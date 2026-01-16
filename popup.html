@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 220px; padding: 12px; font-family: 'Segoe UI', Tahoma, sans-serif; }
+    h4 { margin-top: 0; color: #333; text-align: center; }
+    button { 
+        width: 100%; margin: 4px 0; padding: 10px; 
+        cursor: pointer; border-radius: 5px; border: 1px solid #ddd;
+        font-weight: 500; transition: opacity 0.2s;
+    }
+    button:hover { opacity: 0.8; }
+    .btn-high { background: #28a745; color: white; } 
+    .btn-med { background: #17a2b8; color: white; }
+    .btn-neutral { background: #ffc107; color: black; } 
+    .btn-low { background: #de707b; color: white; }  
+    .btn-destructive { background: #f80f26; color: white; }  
+    .btn-random { background: #6f42c1; color: white; margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <h4>UET ka Survey Auto-Fill by yours truly :D </h4>
+  <button id="random" class="btn-random">Random (Positive :D )</button>
+  <hr>
+  <button id="vhigh" class="btn-high">100% Agree (5)</button>
+  <button id="high" class="btn-med">Moderately Agree (4)</button>
+  <button id="med" class="btn-neutral">Neutral (3)</button>
+  <button id="low" class="btn-low">Disagree (2)</button>
+    <button id="destructive" class="btn-low">Total Destruction :P (1)</button>
+  <script src="popup.js"></script>
+</body>
+</html>

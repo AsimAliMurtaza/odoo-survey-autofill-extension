@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "UET Survey Auto-Filler",
+  "version": "1.2",
+  "description": "Automatically fills out surveys on the UET LMS platform. Open your course survey page and use the extension to auto-fill responses.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://lms.uet.edu.pk/survey/fill/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
